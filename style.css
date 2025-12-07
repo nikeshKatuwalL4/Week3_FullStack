@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: 25px;
+    text-align: center;
+    background: #111;
+    border-bottom: 2px solid #222;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 40px;
+    gap: 40px;
+    width: 100%;
+}
+
+.form-section {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #000;
+    border: 1px solid #222;
+}
+
+.form-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 14px;
+    background: #1a1a1a;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 6px;
+}
+
+input:focus {
+    border-color: #fff;
+}
+
+button {
+    cursor: pointer;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background: #fff;
+    color: #000;
+}
+
+.btn.primary:hover {
+    background: #ccc;
+}
+
+.list-section {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #222;
+    box-shadow: 0 0 20px #000;
+}
+
+#search-input {
+    padding: 12px;
+    background: #1a1a1a;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+#movie-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.movie-item {
+    background: #0d0d0d;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.movie-item:hover {
+    transform: scale(1.02);
+    background: #1a1a1a;
+}
+
+.movie-item p {
+    font-size: 15px;
+    width: 65%;
+}
+
+.edit-btn {
+    background: #fff;
+    color: #000;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.edit-btn:hover {
+    background: #ccc;
+}
+
+.delete-btn {
+    background: #ff3333;
+    color: #fff;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.delete-btn:hover {
+    background: #ff5555;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #111;
+    border-top: 2px solid #222;
+}

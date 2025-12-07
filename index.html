@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Movie Manager</h1>
+</header>
+
+<main class="container">
+
+    <section class="form-section">
+        <h2>Add New Movie</h2>
+        <form id="add-movie-form">
+            <input type="text" id="title" placeholder="Movie Title" required>
+            <input type="text" id="genre" placeholder="Genre">
+            <input type="number" id="year" placeholder="Release Year" required>
+            <button type="submit" class="btn primary">Add Movie</button>
+        </form>
+    </section>
+
+    <section class="list-section">
+        <h2>Movie List</h2>
+        <input type="text" id="search-input" placeholder=" Search by Title or Genre">
+        <div id="movie-list"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Developed by Nikesh Katuwal ©2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
